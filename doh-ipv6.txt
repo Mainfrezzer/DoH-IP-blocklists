@@ -64,7 +64,7 @@
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
 2001:550:2:6f::f3:2                     # doh1.b-cdn.net, doh2.b-cdn.net
-2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
+2001:558:fd00:ca::5                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:558:fe21:6b:96:113:151:145         # dot.xfinity.com
 2001:578:3f::30                         # doh.cox.net, dot.cox.net
 2001:620:0:ff::2                        # dns.switch.ch
@@ -100,7 +100,7 @@
 2001:8d8:100f:f000::200                 # project-evoex.de
 2001:910:800::12                        # ns0.fdn.fr
 2001:910:800::40                        # ns1.fdn.fr
-2001:9e8:4003:c0c1:6b4:feff:fe9b:eb1d   # area51.mywire.org
+2001:9e8:4003:d6c3:6b4:feff:fe9b:eb1d   # area51.mywire.org
 2001:9e8:4039:7761:21a:8cff:fe43:9654   # adguard.bitteeinbyte.de
 2001:a18:1::29                          # dnspub.restena.lu
 2001:a60::53:1                          # dns.mnet-online.de
@@ -126,8 +126,8 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:e5c::10                   # dns.surobe.com
-2003:180:2:4000:0:4:0:53                # dns.telekom.de
-2003:180:2:7000:0:4:0:53                # dns.telekom.de
+2003:180:2:1000:0:4:0:53                # dns.telekom.de
+2003:180:2:8100:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org, faked.org
@@ -209,7 +209,7 @@
 2600:1f18:6296:8903::beef               # doth.huque.com
 2600:1f28:14:800:3ade:2937:f8d:7660     # dns.api.globus.org
 2600:1f28:14:801:89d1:35ca:2a38:a91a    # dns.api.globus.org
-2600:1f28:14:802:2a42:9a89:ccea:8427    # dns.api.globus.org
+2600:1f28:14:802:3e98:5461:48bf:3b6d    # dns.api.globus.org
 2600:1f28:60:800:2a05:c7e1:665f:9b18    # dns.api.staging.globuscs.info
 2600:1f28:60:800:865c:2f8:b40a:6cf7     # dns.api.test.globuscs.info
 2600:1f28:60:800:9f50:4a5d:fd55:37d2    # dns.api.sandbox.globuscs.info
@@ -242,14 +242,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:28a3:0:f:5c7a:55c0:93a1       # eth.link
-2600:9000:28a3:2600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:3600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:5800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:600:f:5c7a:55c0:93a1     # eth.link
-2600:9000:28a3:7000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:ce00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:f000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:3000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:3200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:7200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:800:f:5c7a:55c0:93a1     # eth.link
+2600:9000:28a3:8400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:9c00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:b800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:dc00:f:5c7a:55c0:93a1    # eth.link
 2602:f7f8:2:c::a                        # nyc01.dnscry.pt
 2602:f7f8:7:d::a                        # lax01.dnscry.pt
 2602:f7f8:b:401::a                      # mia01.dnscry.pt
@@ -393,6 +393,7 @@
 2606:4700:3032::6815:380e               # dns.baishiyuan.cn
 2606:4700:3032::6815:3dfe               # dns.mayx.eu.org
 2606:4700:3032::6815:48ee               # mabuktogel.cards
+2606:4700:3032::6815:5704               # mabuktogel.builders
 2606:4700:3032::6815:ebe                # dns.7sec.com.br
 2606:4700:3032::ac43:8841               # doh.centraleu.pi-dns.com, doh.eastas.pi-dns.com, doh.eastau.pi-dns.com, doh.eastus.pi-dns.com, doh.northeu.pi-dns.com, doh.pi-dns.com, doh.westus.pi-dns.com, dot.centraleu.pi-dns.com, dot.eastas.pi-dns.com, dot.eastau.pi-dns.com, dot.eastus.pi-dns.com, dot.northeu.pi-dns.com, dot.westus.pi-dns.com
 2606:4700:3032::ac43:8912               # dns.silen.org
@@ -448,6 +449,7 @@
 2606:4700:3034::6815:5b0e               # doh.tiarap.org
 2606:4700:3034::6815:603e               # dns.blaumer.dev
 2606:4700:3034::6815:887                # comss.one
+2606:4700:3034::ac43:8b1a               # mabuktogel.builders
 2606:4700:3034::ac43:8c5e               # crypto.sx, doh-ipv6.crypto.sx, doh.crypto.sx, odoh.crypto.sx
 2606:4700:3034::ac43:90b6               # doh.asagiri.moe
 2606:4700:3034::ac43:93b2               # adguard-dns.com
@@ -498,6 +500,7 @@
 2606:4700:3036::6815:595c               # puredns.org
 2606:4700:3036::6815:5ddd               # adguard.twotigers.xyz
 2606:4700:3036::6815:5f5f               # dnsguard.pub
+2606:4700:3036::6815:a35                # doh.aaaab3n.moe
 2606:4700:3036::ac43:8191               # www.maxfong.cc
 2606:4700:3036::ac43:823f               # dns.jhangy.us
 2606:4700:3036::ac43:8982               # dns.chriswservers.com
@@ -522,6 +525,7 @@
 2606:4700:3037::6815:4b4c               # dns.bmwhocking.com
 2606:4700:3037::6815:4ecf               # dns.chriswservers.com
 2606:4700:3037::6815:50e1               # okado.online
+2606:4700:3037::ac43:833d               # doh.aaaab3n.moe
 2606:4700:3037::ac43:8cab               # doh.disconnect.app
 2606:4700:3037::ac43:9a86               # okado.online
 2606:4700:3037::ac43:a590               # pooblet.co.za
@@ -1117,6 +1121,7 @@
 2a01:4f8:10a:11ef::2                    # pihole1.hoerli.net
 2a01:4f8:10a:269e::2                    # dns.luma-medien.com
 2a01:4f8:13b:3407::face                 # dns.digitalsize.net
+2a01:4f8:141:1063:1::3                  # doh.niyawe.de
 2a01:4f8:141:316d::117                  # dns-doh.dnsforge.de, dns.dnsforge.de, dns1.dnsforge.de, dns2.dnsforge.de, dns3.dnsforge.de, doh-dns.dnsforge.de, doh.dnsforge.de
 2a01:4f8:141:501d::333                  # de.dns.privex.io
 2a01:4f8:141:edd:1::101                 # dns01.flm9.net
@@ -1140,6 +1145,7 @@
 2a01:4f8:2200:44a1::baad:c0d            # dns.vault81.de
 2a01:4f8:2200:44a1::baad:c0de           # dns.ourvau.lt, dns.redvau.lt
 2a01:4f8:241:4d06::2                    # dns.ihaveacloud.com
+2a01:4f8:a0:6396:1::3                   # doh.niyawe.de
 2a01:4f8:c010:21c1::1                   # hole.elbschloss.xyz
 2a01:4f8:c010:8c35::175                 # dnsforge.de
 2a01:4f8:c010:a181::1                   # doh.luigi.nexific.it
@@ -1277,6 +1283,7 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
+2a03:94e3:2317::                        # dns.anon.no
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
@@ -1358,7 +1365,6 @@
 2a0c:3d00:11:21::59:37                  # nsc.torgues.net
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
-2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:82c0::1                            # doh.suche.org
 2a0c:8901::53                           # dns.dnshome.de, doh.dnshome.de
