@@ -40,7 +40,6 @@ adguard-dns.com
 adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
-adguard.ajinga.net
 adguard.alu.dog
 adguard.beliefanx.cn
 adguard.bitteeinbyte.de
@@ -59,7 +58,6 @@ adguard.kantinyoyok.xyz
 adguard.kasbot.net
 adguard.kiboko.it
 adguard.lege.despagne.net
-adguard.londonwebnerd.cloud
 adguard.maison.gifino.fr
 adguard.meddy94.de
 adguard.neon0404.space
@@ -235,7 +233,6 @@ dns.7vpn.com
 dns.853852.xyz
 dns.886886886.xyz
 dns.888654.xyz
-dns.9999.sg
 dns.a47.me
 dns.aa.net.uk
 dns.abdullahabas.de
@@ -324,7 +321,6 @@ dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
 dns.cynthialabs.net
-dns.d365.in
 dns.d4d.moe
 dns.d94.xyz
 dns.daarrk.tech
@@ -1113,7 +1109,6 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net

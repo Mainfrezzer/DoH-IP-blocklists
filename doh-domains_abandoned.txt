@@ -23,6 +23,7 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
+adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.blogssl.com
@@ -38,6 +39,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -121,6 +123,7 @@ dns.5ososea.com
 dns.688447.xyz
 dns.775467.xyz
 dns.8887744.xyz
+dns.9999.sg
 dns.aaflalo.me
 dns.aaytorr.com
 dns.adblockersite.com
@@ -151,6 +154,7 @@ dns.criena.net
 dns.cwlys.com
 dns.cybershell.xyz
 dns.cybertonic.tech
+dns.d365.in
 dns.d96.info
 dns.de.futuredns.eu.org
 dns.dns-over-https.com
@@ -475,6 +479,7 @@ mnrv.trade
 mo0on15.com
 mru01.dnscry.pt
 msr177.com
+myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
