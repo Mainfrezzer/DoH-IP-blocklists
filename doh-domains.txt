@@ -190,6 +190,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -233,6 +234,7 @@ dns.7vpn.com
 dns.853852.xyz
 dns.886886886.xyz
 dns.888654.xyz
+dns.9999.sg
 dns.a47.me
 dns.aa.net.uk
 dns.abdullahabas.de
@@ -381,7 +383,6 @@ dns.flightspace.net
 dns.floriantinney.de
 dns.flwagners.com
 dns.flymc.cc
-dns.foximao.cn
 dns.foxyfy.net
 dns.freopc.fr
 dns.freyja.pw
@@ -547,7 +548,6 @@ dns.pizzari.me
 dns.pnh.my.id
 dns.porteii.com
 dns.practicallyunhackable.com
-dns.propheci.xyz
 dns.psociety.de
 dns.pub
 dns.pumpkinvrar.com
@@ -621,7 +621,6 @@ dns.thebuckners.org
 dns.therifleman.name
 dns.tipsy.coffee
 dns.tls-data.de
-dns.tracker.ink
 dns.tryk.app
 dns.tuna.tsinghua.edu.cn
 dns.twnic.tw

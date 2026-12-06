@@ -101,7 +101,6 @@ de-d2.foxyfy.net
 de-f1.foxyfy.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -123,7 +122,6 @@ dns.5ososea.com
 dns.688447.xyz
 dns.775467.xyz
 dns.8887744.xyz
-dns.9999.sg
 dns.aaflalo.me
 dns.aaytorr.com
 dns.adblockersite.com
@@ -171,6 +169,7 @@ dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
 dns.fgbk.net
+dns.foximao.cn
 dns.frank-ruan.com
 dns.glf.wtf
 dns.green-ping.lol
@@ -230,6 +229,7 @@ dns.pragmasec.nl
 dns.princex.net
 dns.privado.ovh
 dns.privilab.net
+dns.propheci.xyz
 dns.r1bnc.com
 dns.rafn.is
 dns.reckoningslug.name
@@ -252,6 +252,7 @@ dns.thegoodsource.net
 dns.theres.one
 dns.thiz.top
 dns.tierradeayala.com
+dns.tracker.ink
 dns.truong.fi
 dns.trust404.win
 dns.uplenk.com
