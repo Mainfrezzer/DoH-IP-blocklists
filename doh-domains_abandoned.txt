@@ -23,7 +23,6 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
-adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.blogssl.com
@@ -39,7 +38,6 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
-adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -73,7 +71,6 @@ bestwon203.com
 bigora2.vuhai.de
 biying.flymlc.com
 bl.eq.md
-blackhole.myon.lu
 bld.sys-adm.in
 blitz.ahadns.com
 blockerads.multimediaconcept.fr
@@ -241,7 +238,6 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
-dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.sriedmueadguard.casa
@@ -257,7 +253,6 @@ dns.trust404.win
 dns.uplenk.com
 dns.us.futuredns.eu.org
 dns.vinokurov.tk
-dns.vip-kingstore.xyz
 dns.vishalk.com
 dns.vojtat.cz
 dns.wahr.top
@@ -310,6 +305,7 @@ dnsovertls2.sinodun.com
 dnsovertls3.sinodun.com
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
+do-39574-tr.xyz
 doh-ch.blahdns.com
 doh-dns.adblockersite.com
 doh-dns.sitdns.com
@@ -352,7 +348,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
@@ -418,6 +413,7 @@ groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
 ha.o51r15.com
+hfgx.shop
 hk.rslvr.eu
 hk2.ooroot.com
 hkname.freecdn.one
@@ -594,6 +590,7 @@ www.elshad-adgh-dns.ru
 www.memorialus.eu.org
 www.pukanuragan.ru
 www.zburger.top
+xholgm.top
 xmr.land
 xorbiadns.com
 xray.krnl.eu
