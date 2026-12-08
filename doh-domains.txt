@@ -177,6 +177,7 @@ crypto.sx
 cryptostorm.is
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -191,6 +192,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -322,6 +324,7 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
+dns.cybertonic.tech
 dns.cynthialabs.net
 dns.d4d.moe
 dns.d94.xyz
@@ -727,7 +730,6 @@ dnssilo.top
 dnstls.mobik.com
 dnsvps.familiamv.net
 dnswebvsn.com
-do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 dog.dns.qwer.pw
@@ -830,6 +832,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -961,9 +964,6 @@ galileo.math.unipd.it
 gayanalysing.co.uk
 gb-cov-w-f-1.nashkan.net
 gb-cov-w-p-1.nashkan.net
-gb-lon-w-f-1.nashkan.net
-gb-lon-w-p-1.nashkan.net
-gb-lon-w-p-2.nashkan.net
 geg01.dnscry.pt
 getdnsapi.net
 glf.wtf
@@ -982,6 +982,7 @@ han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
 helios.plan9-dns.com
+hfgx.shop
 himedns.com
 hitian.me
 hk-hkg.doh.sb
@@ -1030,7 +1031,6 @@ johneldenring.lol
 jp-dns1.bancuh.com
 jp-kix.doh.sb
 jp-nrt.doh.sb
-jp-tyo-w-p-1.nashkan.net
 jp01.dns4me.net
 jp2.ooroot.com
 jpdns.cola16.app
@@ -1049,6 +1049,7 @@ kr2.ooroot.com
 kracon.anycast.uncensoreddns.org
 kronos.plan9-dns.com
 krtekvpn.duckdns.org
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 l337.site
 las-vegas.privacy-dns.pw
@@ -1108,6 +1109,7 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1117,8 +1119,6 @@ netcup.mismat.ch
 newd.rezyro.com
 nicsezcheckfbi.gov
 nl-ams.doh.sb
-nl-dro-w-f-1.nashkan.net
-nl-dro-w-p-1.nashkan.net
 nl.dns.privex.io
 noads.imbuffering.com
 noads.joindns4.eu
