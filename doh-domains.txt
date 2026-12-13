@@ -40,6 +40,7 @@ adguard-dns.com
 adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
+adguard.ajinga.net
 adguard.alu.dog
 adguard.beliefanx.cn
 adguard.bitteeinbyte.de
@@ -176,6 +177,7 @@ crypto.sx
 cryptostorm.is
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -592,7 +594,6 @@ dns.skrep.in
 dns.slinkyman.net
 dns.smartguard.io
 dns.soldier.terumi.club
-dns.spil.co.id
 dns.spirio.fr
 dns.sstomp.nl
 dns.startupstack.tech
@@ -726,6 +727,7 @@ dnssilo.top
 dnstls.mobik.com
 dnsvps.familiamv.net
 dnswebvsn.com
+do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 dog.dns.qwer.pw
@@ -900,6 +902,7 @@ dot1.appliedprivacy.net
 dotdns.cryptroute.com
 doth.huque.com
 draco.plan9-ns2.com
+droyd.top
 dtw01.dnscry.pt
 dual.home.daniil.it
 dub01.dnscry.pt
@@ -976,6 +979,7 @@ han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
 helios.plan9-dns.com
+hfgx.shop
 himedns.com
 hitian.me
 hk-hkg.doh.sb
@@ -1043,6 +1047,7 @@ kr2.ooroot.com
 kracon.anycast.uncensoreddns.org
 kronos.plan9-dns.com
 krtekvpn.duckdns.org
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 l337.site
 las-vegas.privacy-dns.pw
@@ -1051,6 +1056,7 @@ lastentarvike.fi
 lax01.dnscry.pt
 lax02.dnscry.pt
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1100,8 +1106,8 @@ morbitzer.de
 mozilla.cloudflare-dns.com
 muc01.dnscry.pt
 muli.stusta.mhn.de
-multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1284,7 +1290,6 @@ security.rabbitdns.org
 seoul.dnsovertor.cc
 sg-dns1.bancuh.com
 sg-sin.doh.sb
-sg-w-f-1.nashkan.net
 sg.yepdns.com
 sg01.dns4me.net
 sg1.dnswarden.com
@@ -1408,7 +1413,6 @@ www.unasw.eu
 wyx.cloud
 xbcpb668.com
 xenergy.cc
-xholgm.top
 xn--durhre-yxa.de
 yhz01.dnscry.pt
 your-dns.run
