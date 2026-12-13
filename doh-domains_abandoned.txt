@@ -164,6 +164,7 @@ dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
 dns.east.comss.one
+dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
@@ -388,6 +389,7 @@ dot.no.ahadns.net
 dot.ny.ahadns.net
 dot.occ.top
 dot.pl.ahadns.net
+droyd.top
 drs.rustsword.com
 ecs-doh.dnswarden.com
 edgy-dns.com
@@ -484,6 +486,7 @@ mnrv.trade
 mo0on15.com
 mru01.dnscry.pt
 msr177.com
+myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
@@ -549,6 +552,8 @@ resolver-eu.lelux.fi
 resolver.dnsprivacy.org.uk
 resolver.noaddns.com
 revelio.top
+ro-buc-w-f-1.nashkan.net
+ro-buc-w-p-1.nashkan.net
 sby-doh.limotelu.org
 secondary.dns.seia.io
 secure-dns.dns-ga.de
