@@ -117,6 +117,7 @@ armorrush.eu.org
 asia.tri-dns.net
 at.pzhg.me
 atl01.dnscry.pt
+atris.cyou
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
 au01.dns4me.net
@@ -188,6 +189,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -312,6 +314,7 @@ dns.colorfreedom.org
 dns.comff.net
 dns.comss.one
 dns.connect.fail
+dns.containerpi.com
 dns.controld.com
 dns.cryptomize.com
 dns.crystalyx.net
@@ -327,7 +330,6 @@ dns.daemon.za.net
 dns.dallinbryce.com
 dns.datenquark.de
 dns.david888.com
-dns.daw.dev
 dns.deadsec.net
 dns.decky.eu
 dns.decloudus.com
@@ -724,6 +726,7 @@ dnssilo.top
 dnstls.mobik.com
 dnsvps.familiamv.net
 dnswebvsn.com
+do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 dog.dns.qwer.pw
@@ -975,6 +978,7 @@ han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
 helios.plan9-dns.com
+hfgx.shop
 himedns.com
 hitian.me
 hk-hkg.doh.sb
@@ -992,6 +996,7 @@ hshh.org
 httpdns-push.heytapmobile.com
 httpdns-sc.aliyuncs.com
 httpdns.meituan.com
+hungary.privacy-dns.pw
 hydra.plan9-ns1.com
 i.233py.com
 ibksturm.synology.me
@@ -1001,6 +1006,7 @@ ihctw.synology.me
 iij.jp
 ikarosalpha.xyz
 in-blr.doh.sb
+india.privacy-dns.pw
 ines.zfn.uni-bremen.de
 inpssh.online
 internetsehat.bebasid.com
@@ -1100,8 +1106,8 @@ morbitzer.de
 mozilla.cloudflare-dns.com
 muc01.dnscry.pt
 muli.stusta.mhn.de
+multi.dns.marbledfennec.net
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1310,6 +1316,7 @@ sukidayo.eu.org
 sundalandia.pp.ua
 sunnygyl.com
 svc2.diarbagus.id
+sweden.privacy-dns.pw
 switch.ch
 switzerland.privacy-dns.pw
 syd.adfilter.net

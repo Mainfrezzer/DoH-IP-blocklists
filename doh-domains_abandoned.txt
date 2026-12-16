@@ -61,7 +61,6 @@ apne1.dns.terumi.club
 asia.dnscepat.id
 at-wie-w-p-1.nashkan.net
 ath01.dnscry.pt
-atris.cyou
 au.rslvr.eu
 awan.ftp.sh
 b.family.ns.dnslify.com
@@ -103,7 +102,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -150,13 +148,13 @@ dns.chocolatezz.xyz
 dns.cloud88.com.au
 dns.cloudseriousshit.com
 dns.comeonjames.club
-dns.containerpi.com
 dns.cooluc.com
 dns.criena.net
 dns.cwlys.com
 dns.cybershell.xyz
 dns.d365.in
 dns.d96.info
+dns.daw.dev
 dns.de.futuredns.eu.org
 dns.dns-over-https.com
 dns.dnsoverhttps.net
@@ -312,7 +310,6 @@ dnsovertls2.sinodun.com
 dnsovertls3.sinodun.com
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
-do-39574-tr.xyz
 doh-ch.blahdns.com
 doh-dns.adblockersite.com
 doh-dns.sitdns.com
@@ -424,7 +421,6 @@ groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
 ha.o51r15.com
-hfgx.shop
 hk.rslvr.eu
 hk2.ooroot.com
 hkname.freecdn.one
@@ -432,7 +428,6 @@ hkvps.hshoe.cn
 home.enjoymylife.net
 hostdare.qtxd.net
 hrk01.dnscry.pt
-hungary.privacy-dns.pw
 hydroxlab.ru.com
 i.233py.com.a.bdydns.com
 i.passcloud.xyz
@@ -440,7 +435,6 @@ iana.tenta.io
 id.terra.my.id
 imperio.top
 inde.ragnvindr.org
-india.privacy-dns.pw
 iris.woozeno.eu
 irre.li
 jambi.undo.it
@@ -486,7 +480,7 @@ mnrv.trade
 mo0on15.com
 mru01.dnscry.pt
 msr177.com
-multi.dns.marbledfennec.net
+myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
@@ -573,7 +567,6 @@ snoke.meganerd.nl
 squidmall.vip
 sriedmueadguard.casa
 surt.ml
-sweden.privacy-dns.pw
 syd01.dnscry.pt
 t2c.240130034.xyz
 tecdrive.site
