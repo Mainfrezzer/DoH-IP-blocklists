@@ -61,7 +61,6 @@ apne1.dns.terumi.club
 asia.dnscepat.id
 at-wie-w-p-1.nashkan.net
 ath01.dnscry.pt
-atris.cyou
 au.rslvr.eu
 awan.ftp.sh
 b.family.ns.dnslify.com
@@ -76,7 +75,6 @@ biying.flymlc.com
 bl.eq.md
 bld.sys-adm.in
 blitz.ahadns.com
-blockerads.multimediaconcept.fr
 bog01.dnscry.pt
 bom01.dnscry.pt
 br.servers.legat.ml
@@ -164,7 +162,6 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.editechstudio.com
@@ -614,7 +611,6 @@ www.elshad-adgh-dns.ru
 www.memorialus.eu.org
 www.pukanuragan.ru
 www.zburger.top
-xholgm.top
 xmr.land
 xorbiadns.com
 xray.krnl.eu
