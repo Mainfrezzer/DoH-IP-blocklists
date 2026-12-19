@@ -102,6 +102,7 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -242,7 +243,6 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
-dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.spil.co.id
@@ -390,7 +390,6 @@ dot.no.ahadns.net
 dot.ny.ahadns.net
 dot.occ.top
 dot.pl.ahadns.net
-droyd.top
 drs.rustsword.com
 ecs-doh.dnswarden.com
 edgy-dns.com
