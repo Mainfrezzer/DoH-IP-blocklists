@@ -15,7 +15,6 @@ ad.anym0re.ru
 ad1.heronet.nl
 adblock.any.dns.nixnet.xyz
 adblock.borjalopez.eu
-adblock.krctech.dev
 adblock.lux1.dns.nixnet.xyz
 adblock.lv1.dns.nixnet.xyz
 adblock.ny1.dns.nixnet.xyz
@@ -103,7 +102,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -505,6 +503,7 @@ ns.nerdytechgeeks.co.za
 ns1-doh.iriseden.fr
 ns1.dnsprivacy.at
 ns1.dotls.org
+ns1.opennameserver.org
 ns1.qquack.org
 ns1.sc-lezhi.com
 ns2-doh.iriseden.fr
