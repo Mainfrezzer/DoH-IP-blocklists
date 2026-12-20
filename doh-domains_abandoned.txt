@@ -18,7 +18,6 @@ adblock.borjalopez.eu
 adblock.lux1.dns.nixnet.xyz
 adblock.lv1.dns.nixnet.xyz
 adblock.ny1.dns.nixnet.xyz
-addns1.m-it.ro
 adg.rokh.biz
 adguard-dns.rouga.ch
 adguard-dns.turker.info
@@ -42,6 +41,7 @@ adguard.lista.my.id
 adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
+adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -103,7 +103,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -392,7 +391,6 @@ dot.no.ahadns.net
 dot.ny.ahadns.net
 dot.occ.top
 dot.pl.ahadns.net
-droyd.top
 drs.rustsword.com
 ecs-doh.dnswarden.com
 edgy-dns.com
@@ -483,7 +481,6 @@ mnrv.trade
 mo0on15.com
 mru01.dnscry.pt
 msr177.com
-myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
@@ -613,7 +610,6 @@ www.elshad-adgh-dns.ru
 www.memorialus.eu.org
 www.pukanuragan.ru
 www.zburger.top
-xholgm.top
 xmr.land
 xorbiadns.com
 xray.krnl.eu
