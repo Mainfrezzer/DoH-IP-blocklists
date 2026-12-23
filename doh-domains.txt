@@ -354,6 +354,7 @@ dns.dremaxx.de
 dns.dyn1.de
 dns.dynx.pro
 dns.eddi.net
+dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.elemental.software
@@ -401,6 +402,7 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
+dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
