@@ -344,7 +344,6 @@ dns.dns-53.us
 dns.dns.pub
 dns.dnsforge.de
 dns.dnsguard.pub
-dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.doh.pub
@@ -786,7 +785,6 @@ doh.dns.sb
 doh.dns4all.eu
 doh.dnscrypt.uk
 doh.dnsforge.de
-doh.dnshome.de
 doh.doh.pub
 doh.domreg.lt
 doh.dot.pub
@@ -824,7 +822,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
