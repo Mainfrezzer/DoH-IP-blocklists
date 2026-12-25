@@ -101,7 +101,6 @@ al223-a73e-bj-v0.0.dxng.net
 all.dns.mullvad.net
 alleesph.online
 alpha-dns.quad9.net
-ams01.dnscry.pt
 ams02.dnscry.pt
 ant.dns.qwer.pw
 antivirus.bebasid.com
@@ -413,7 +412,6 @@ dns.home.daniil.it
 dns.horcrux.vip
 dns.hostux.net
 dns.hotta.page
-dns.hshoe.cn
 dns.hujiayucc.cn
 dns.iamanuragh.in
 dns.iamninja.ru
@@ -822,6 +820,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -1098,7 +1097,6 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
