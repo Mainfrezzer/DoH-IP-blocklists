@@ -179,6 +179,7 @@ dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
 dns.fgbk.net
+dns.flightspace.net
 dns.frank-ruan.com
 dns.glf.wtf
 dns.green-ping.lol
@@ -435,7 +436,6 @@ glacius.top
 groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
-gustamadh.dynv6.net
 gva01.dnscry.pt
 ha.o51r15.com
 haf01.dnscry.pt
