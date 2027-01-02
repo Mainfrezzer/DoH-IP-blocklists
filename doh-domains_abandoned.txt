@@ -358,6 +358,7 @@ doh.in.ahadns.net
 doh.infotek.net.id
 doh.it.ahadns.net
 doh.iucc.ac.il
+doh.kekew.info
 doh.kel.pe
 doh.kutu.my.id
 doh.linngde.com
